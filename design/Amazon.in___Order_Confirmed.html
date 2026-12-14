@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Placed - Amazon.in</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3e08e99372fc69c8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'squid-ink': '#131921',
+        'on-squid-ink': '#FFFFFF',
+        'slate-navy': '#232F3E',
+        'on-slate-navy': '#FFFFFF',
+        'footer-deep': '#131A22',
+        'on-footer-deep': '#DDDDDD',
+        'search-amber': '#FEBD69',
+        'on-search-amber': '#131921',
+        'cta-yellow': '#FFD814',
+        'on-cta-yellow': '#0F1111',
+        'cta-yellow-hover': '#F7CA00',
+        'cta-orange': '#FFA41C',
+        'on-cta-orange': '#0F1111',
+        'amazon-orange': '#FF9900',
+        'deal-red': '#CC0C39',
+        'on-deal-red': '#FFFFFF',
+        'prime-blue': '#146EB4',
+        'link-teal': '#007185',
+        'link-hover': '#C7511F',
+        'success': '#067D62',
+        'on-success': '#FFFFFF',
+        'light-primary': '#131921',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#007185',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0F1111',
+        'light-surface-canvas': '#E3E6E6',
+        'light-surface-subtle': '#F7F8F8',
+        'light-surface-tint': '#F0F2F2',
+        'light-on-surface-muted': '#565959',
+        'light-outline': '#D5D9D9',
+        'light-outline-strong': '#888C8C',
+      },
+      borderRadius: {
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['21px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-canvas text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Global Amazon.in Header (identical shell) -->
+    <header class="bg-squid-ink text-on-squid-ink sticky top-0 z-30">
+      <div class="max-w-[1500px] mx-auto px-gutter-lg py-gutter-sm flex items-center gap-gutter-md">
+        <a href="#top" class="flex items-baseline gap-0.5 px-gutter-sm py-1 rounded-xs border border-transparent hover:border-on-squid-ink shrink-0">
+          <span class="font-headline text-headline-lg text-on-squid-ink tracking-tight">amazon</span>
+          <span class="font-body text-body-sm text-amazon-orange font-semibold">.in</span>
+        </a>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="hidden md:flex items-center gap-1 px-gutter-sm py-1 rounded-xs border border-transparent hover:border-on-squid-ink text-left shrink-0">
+          <span class="material-symbols-outlined text-title-md text-on-squid-ink" aria-hidden="true">location_on</span>
+          <div class="flex flex-col leading-tight">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-footer-deep">Delivering to Bengaluru 560001</span>
+            <span data-design-text-token="title-sm" class="text-title-sm text-on-squid-ink">Update location</span>
+          </div>
+        </button>
+
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex-1 flex items-stretch rounded-sm overflow-hidden bg-light-surface focus-within:ring-2 focus-within:ring-amazon-orange">
+          <div class="hidden sm:flex items-center bg-light-surface-tint text-light-on-surface-muted px-gutter-md border-r border-light-outline text-label-sm cursor-pointer">
+            <span>All</span>
+            <span class="material-symbols-outlined text-title-sm ml-1" aria-hidden="true">arrow_drop_down</span>
+          </div>
+          <input id="search-input-01" type="search" aria-label="Search Amazon.in" placeholder="Search Amazon.in" class="flex-1 border-0 bg-light-surface text-light-on-surface placeholder-light-on-surface-muted font-body text-body-md px-gutter-md py-2 focus:ring-0">
+          <button type="submit" aria-label="Go" class="bg-search-amber text-on-search-amber px-gutter-lg flex items-center justify-center hover:bg-amazon-orange transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">search</span>
+          </button>
+        </form>
+
+        <button type="button" class="hidden lg:flex items-center gap-1 px-gutter-sm py-2 rounded-xs border border-transparent hover:border-on-squid-ink shrink-0">
+          <span class="font-label text-label-md text-on-squid-ink">EN</span>
+          <span class="material-symbols-outlined text-title-sm text-on-footer-deep" aria-hidden="true">arrow_drop_down</span>
+        </button>
+
+        <a href="#account" class="hidden sm:flex flex-col px-gutter-sm py-1 rounded-xs border border-transparent hover:border-on-squid-ink leading-tight shrink-0">
+          <span class="text-label-sm text-on-footer-deep">Hello, Aarav</span>
+          <span class="text-title-sm text-on-squid-ink flex items-center">Account &amp; Lists <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_drop_down</span></span>
+        </a>
+
+        <a href="#orders" class="hidden md:flex flex-col px-gutter-sm py-1 rounded-xs border border-transparent hover:border-on-squid-ink leading-tight shrink-0">
+          <span class="text-label-sm text-on-footer-deep">Returns</span>
+          <span class="text-title-sm text-on-squid-ink">&amp; Orders</span>
+        </a>
+
+        <a href="#cart" class="flex items-end gap-1 px-gutter-sm py-1 rounded-xs border border-transparent hover:border-on-squid-ink shrink-0">
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-display-lg-mobile text-on-squid-ink" aria-hidden="true">shopping_cart</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute -top-1 left-3 bg-squid-ink px-1 rounded-full font-title text-title-sm text-amazon-orange tabular-nums">
+              <span data-design-text-token="title-sm">0</span>
+            </span>
+          </div>
+          <span class="font-title text-title-sm text-on-squid-ink pb-0.5">Cart</span>
+        </a>
+      </div>
+
+      <nav aria-label="Departments" class="bg-slate-navy text-on-slate-navy">
+        <div class="max-w-[1500px] mx-auto px-gutter-lg py-1.5 flex items-center gap-gutter-lg overflow-x-auto text-label-md whitespace-nowrap">
+          <button type="button" class="flex items-center gap-1 font-title text-title-sm hover:underline shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+            <span>All</span>
+          </button>
+          <a href="#fresh" class="hover:underline shrink-0">Fresh</a>
+          <a href="#mx-player" class="hover:underline shrink-0">MX Player</a>
+          <a href="#sell" class="hover:underline shrink-0">Sell</a>
+          <a href="#bestsellers" class="hover:underline shrink-0">Bestsellers</a>
+          <a href="#deals" class="hover:underline shrink-0">Today&#39;s Deals</a>
+          <a href="#mobiles" class="hover:underline shrink-0">Mobiles</a>
+          <a href="#prime" class="hover:underline shrink-0">Prime</a>
+          <a href="#electronics" class="hover:underline shrink-0">Electronics</a>
+          <a href="#customer-service" class="hover:underline shrink-0">Customer Service</a>
+          <a href="#home-kitchen" class="hover:underline shrink-0">Home &amp; Kitchen</a>
+          <a href="#fashion" class="hover:underline shrink-0">Fashion</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Confirmation Card -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-page-margin py-section">
+      <section class="bg-light-surface border border-light-outline rounded-md p-8 flex flex-col gap-gutter-lg">
+        <div class="flex items-start gap-gutter-md border-b border-light-outline pb-gutter-lg">
+          <span class="material-symbols-outlined text-display-lg-mobile text-success shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg text-success">Order placed, thank you!</h1>
+            <p class="text-body-md text-light-on-surface">Confirmation will be sent to your email.</p>
+            <p class="font-mono text-mono-sm text-light-on-surface-muted pt-1">Order #408-9182734-5521004</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl border-b border-light-outline pb-gutter-lg">
+          <div class="flex flex-col gap-1">
+            <h2 class="font-title text-title-sm text-light-on-surface">Shipping to Aarav Sharma</h2>
+            <p class="text-body-md text-light-on-surface-muted">
+              42, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru, KARNATAKA 560001
+            </p>
+          </div>
+          <div class="flex flex-col gap-1">
+            <h2 class="font-title text-title-sm text-light-on-surface">Guaranteed delivery</h2>
+            <p class="font-title text-headline-sm text-success">Tomorrow, 15 Dec</p>
+            <p class="text-body-sm text-light-on-surface-muted">Paid ₹1,63,389.00 via HDFC Credit Card</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-title text-title-md text-light-on-surface">Items in this shipment</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <div class="border border-light-outline rounded-sm p-3 flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-kTTHJG9SuM8Y2g63ZIGSvn-LqFHq8Ywy1i49kmmHTVry2EFb3ILVproPXqeuimvZOZeg8AUQcOZn7jMMIf5_mnn7nRb6ntDzsJe-bzaeF8z_bkfmsS7YQ3EOUb1uuy0tJPOKOnEm8wZh99Hsv-5sKoeNoMOzGy0yCmO_KATVJwyM_gKbWtT8HND9MFnd3X1xBJYyaos7Orbp45zxmDakyqPARev_WCSnxbubVWIJ1XSjzZX5JfhbCBuKqBO2" alt="Sony WH-1000XM5" class="w-14 h-14 object-contain bg-light-surface-subtle p-1 shrink-0" data-stitch-original-src="df88b68875a59cb5===../../images/prod_sony_headphones.jpg">
+              <span class="text-body-sm text-light-on-surface line-clamp-2">Sony WH-1000XM5 Headphones</span>
+            </div>
+            <div class="border border-light-outline rounded-sm p-3 flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrABojYxHFfBaqpQxZrjaCHJVhq-wfM5awZuGFbFsnjlB_dv6SAcZs2sFHsYZe-QM6w4NwY1EQItfVHtn8emKeh0KPp4aTkDUmRS3kkRnGFlH_Y36yfIa6QjkSKADgDLametoSEOETHCcbM5T_bDAAuOD-qarfhFHTNtbdjjaT7ky1EYTcx9ttoJ53g5PGCJjYzwVCLtRg6hqnzw2w6O0vg6UXT35DbqjInzqBYm7v3xN9WBukYe3miTQYs" alt="Apple iPhone 16 Pro" class="w-14 h-14 object-contain bg-light-surface-subtle p-1 shrink-0" data-stitch-original-src="de50390e49ec8315===../../images/prod_iphone_pro.jpg">
+              <span class="text-body-sm text-light-on-surface line-clamp-2">Apple iPhone 16 Pro (256 GB)</span>
+            </div>
+            <div class="border border-light-outline rounded-sm p-3 flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6-kTmmAUgrXtwhHqr1XC2GmEQz9L9zgkPBW_Tm28cOE8hMe2wJZ0Ro4Y1I33HWeczQyinjXTTeETlP-GYUcq8EBv3UUZAloq_0TeqDfj7NTHNt7UCqe5X9p_MHurEhhI1yv8BkicoJSlzV32q7V0eC5LXDzEolDsqKb5sNxLsxvL44nAiaYmBnFD3vlE2X_qsnkFSrUUZW7vkYLdURwvJiFf9a-5BchyjtTeamjbPJjkpKGBoMvLA" alt="Echo Dot 5th Gen" class="w-14 h-14 object-contain bg-light-surface-subtle p-1 shrink-0" data-stitch-original-src="151d941476a5cf41===../../images/prod_echo_dot.jpg">
+              <span class="text-body-sm text-light-on-surface line-clamp-2">Echo Dot (5th Gen)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center rounded-full bg-cta-yellow hover:bg-cta-yellow-hover text-on-cta-yellow font-label text-label-lg px-6 py-2.5 shadow-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Continue shopping</span>
+          </button>
+          <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="inline-flex items-center justify-center rounded-md bg-light-surface border border-light-outline-strong text-light-on-surface font-label text-label-md px-5 py-2 hover:bg-light-surface-subtle transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Review or edit your order</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Global Amazon.in Footer (identical shell) -->
+    <footer class="mt-auto">
+      <a href="#top" class="block w-full bg-slate-navy hover:bg-squid-ink text-on-slate-navy text-center py-3 font-label text-label-md transition-colors duration-state-change">
+        Back to top
+      </a>
+      <div class="bg-footer-deep text-on-footer-deep py-5 text-center text-body-sm">
+        <p>© 1996-2026, Amazon.com, Inc. or its affiliates · Amazon.in</p>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Amazon.in Storefront",
+  "description": "Online Shopping site in India: Shop Online for Mobiles, Electronics, Appliances, Fashion and More on Amazon.in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

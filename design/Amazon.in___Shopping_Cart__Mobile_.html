@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon.in Shopping Cart (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3e08e99372fc69c8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'squid-ink': '#131921',
+        'on-squid-ink': '#FFFFFF',
+        'slate-navy': '#232F3E',
+        'on-slate-navy': '#FFFFFF',
+        'footer-deep': '#131A22',
+        'on-footer-deep': '#DDDDDD',
+        'search-amber': '#FEBD69',
+        'on-search-amber': '#131921',
+        'cta-yellow': '#FFD814',
+        'on-cta-yellow': '#0F1111',
+        'cta-yellow-hover': '#F7CA00',
+        'cta-orange': '#FFA41C',
+        'on-cta-orange': '#0F1111',
+        'amazon-orange': '#FF9900',
+        'deal-red': '#CC0C39',
+        'on-deal-red': '#FFFFFF',
+        'prime-blue': '#146EB4',
+        'link-teal': '#007185',
+        'link-hover': '#C7511F',
+        'success': '#067D62',
+        'on-success': '#FFFFFF',
+        'light-primary': '#131921',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#007185',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0F1111',
+        'light-surface-canvas': '#E3E6E6',
+        'light-surface-subtle': '#F7F8F8',
+        'light-surface-tint': '#F0F2F2',
+        'light-on-surface-muted': '#565959',
+        'light-outline': '#D5D9D9',
+        'light-outline-strong': '#888C8C',
+      },
+      borderRadius: {
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['21px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-canvas text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Amazon.in Header -->
+    <header class="bg-squid-ink text-on-squid-ink sticky top-0 z-30">
+      <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" aria-label="Menu" class="p-1">
+            <span class="material-symbols-outlined text-headline-lg text-on-squid-ink" aria-hidden="true">menu</span>
+          </button>
+          <a href="#top" class="flex items-baseline gap-0.5">
+            <span class="font-headline text-headline-md text-on-squid-ink tracking-tight">amazon</span>
+            <span class="font-body text-body-sm text-amazon-orange font-semibold">.in</span>
+          </a>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#account" class="text-label-md text-on-squid-ink">Sign in ›</a>
+          <a href="#cart" class="relative flex items-center">
+            <span class="material-symbols-outlined text-headline-lg text-on-squid-ink" aria-hidden="true">shopping_cart</span>
+            <span class="ml-0.5 font-title text-title-sm text-amazon-orange tabular-nums">3</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-slate-navy text-on-slate-navy px-gutter-md py-2 flex items-center gap-1.5 text-label-sm">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+        <span>Deliver to Bengaluru 560001</span>
+      </div>
+    </header>
+
+    <!-- Main Mobile Cart -->
+    <main class="flex-1 flex flex-col gap-gutter-md pb-section">
+      <!-- Sticky Subtotal & Proceed -->
+      <section class="bg-light-surface p-gutter-lg flex flex-col gap-gutter-sm border-b border-light-outline">
+        <div class="flex items-baseline gap-2 tabular-nums">
+          <span class="font-body text-headline-sm text-light-on-surface">Subtotal</span>
+          <span class="font-headline text-display-lg-mobile text-light-on-surface">₹1,65,389.00</span>
+        </div>
+        <div class="flex items-center gap-1.5 text-body-sm text-success">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          <span>Your order is eligible for FREE Delivery.</span>
+        </div>
+        <button type="button" class="w-full rounded-full bg-cta-yellow text-on-cta-yellow font-label text-label-lg py-2.5 shadow-sm">
+          Proceed to Buy (3 items)
+        </button>
+      </section>
+
+      <!-- Cart Items -->
+      <section class="flex flex-col gap-gutter-sm">
+        <!-- Item 1 -->
+        <article class="bg-light-surface p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-kTTHJG9SuM8Y2g63ZIGSvn-LqFHq8Ywy1i49kmmHTVry2EFb3ILVproPXqeuimvZOZeg8AUQcOZn7jMMIf5_mnn7nRb6ntDzsJe-bzaeF8z_bkfmsS7YQ3EOUb1uuy0tJPOKOnEm8wZh99Hsv-5sKoeNoMOzGy0yCmO_KATVJwyM_gKbWtT8HND9MFnd3X1xBJYyaos7Orbp45zxmDakyqPARev_WCSnxbubVWIJ1XSjzZX5JfhbCBuKqBO2" alt="Sony WH-1000XM5" class="w-24 h-24 object-contain bg-light-surface-subtle p-1 shrink-0" data-stitch-original-src="df88b68875a59cb5===../../images/prod_sony_headphones.jpg">
+            <div class="flex-1 flex flex-col gap-0.5">
+              <h2 class="font-title text-title-sm text-light-on-surface line-clamp-2">Sony WH-1000XM5 Wireless Noise Cancelling Headphones</h2>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums">₹29,990.00</span>
+              <span class="text-body-sm text-success">In stock</span>
+              <span class="text-body-sm text-prime-blue font-title">prime</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 pt-1">
+            <div class="inline-flex items-center border border-light-outline-strong rounded-full px-3 py-1 gap-3 bg-light-surface-subtle text-body-sm">
+              <button type="button" aria-label="Decrease quantity">-</button>
+              <span class="font-title tabular-nums">1</span>
+              <button type="button" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="px-3 py-1 rounded-md border border-light-outline text-body-sm text-light-on-surface">Delete</button>
+            <button type="button" class="px-3 py-1 rounded-md border border-light-outline text-body-sm text-light-on-surface">Save for later</button>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="bg-light-surface p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrABojYxHFfBaqpQxZrjaCHJVhq-wfM5awZuGFbFsnjlB_dv6SAcZs2sFHsYZe-QM6w4NwY1EQItfVHtn8emKeh0KPp4aTkDUmRS3kkRnGFlH_Y36yfIa6QjkSKADgDLametoSEOETHCcbM5T_bDAAuOD-qarfhFHTNtbdjjaT7ky1EYTcx9ttoJ53g5PGCJjYzwVCLtRg6hqnzw2w6O0vg6UXT35DbqjInzqBYm7v3xN9WBukYe3miTQYs" alt="Apple iPhone 16 Pro" class="w-24 h-24 object-contain bg-light-surface-subtle p-1 shrink-0" data-stitch-original-src="de50390e49ec8315===../../images/prod_iphone_pro.jpg">
+            <div class="flex-1 flex flex-col gap-0.5">
+              <h2 class="font-title text-title-sm text-light-on-surface line-clamp-2">Apple iPhone 16 Pro (256 GB) - Natural Titanium</h2>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums">₹1,29,900.00</span>
+              <span class="text-body-sm text-success">In stock</span>
+              <span class="text-body-sm text-prime-blue font-title">prime</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 pt-1">
+            <div class="inline-flex items-center border border-light-outline-strong rounded-full px-3 py-1 gap-3 bg-light-surface-subtle text-body-sm">
+              <button type="button" aria-label="Decrease quantity">-</button>
+              <span class="font-title tabular-nums">1</span>
+              <button type="button" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="px-3 py-1 rounded-md border border-light-outline text-body-sm text-light-on-surface">Delete</button>
+            <button type="button" class="px-3 py-1 rounded-md border border-light-outline text-body-sm text-light-on-surface">Save for later</button>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="bg-light-surface p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6-kTmmAUgrXtwhHqr1XC2GmEQz9L9zgkPBW_Tm28cOE8hMe2wJZ0Ro4Y1I33HWeczQyinjXTTeETlP-GYUcq8EBv3UUZAloq_0TeqDfj7NTHNt7UCqe5X9p_MHurEhhI1yv8BkicoJSlzV32q7V0eC5LXDzEolDsqKb5sNxLsxvL44nAiaYmBnFD3vlE2X_qsnkFSrUUZW7vkYLdURwvJiFf9a-5BchyjtTeamjbPJjkpKGBoMvLA" alt="Echo Dot 5th Gen" class="w-24 h-24 object-contain bg-light-surface-subtle p-1 shrink-0" data-stitch-original-src="151d941476a5cf41===../../images/prod_echo_dot.jpg">
+            <div class="flex-1 flex flex-col gap-0.5">
+              <h2 class="font-title text-title-sm text-light-on-surface line-clamp-2">Echo Dot (5th Gen) Smart Speaker with Alexa</h2>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums">₹5,499.00</span>
+              <span class="text-body-sm text-success">In stock</span>
+              <span class="text-body-sm text-prime-blue font-title">prime</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 pt-1">
+            <div class="inline-flex items-center border border-light-outline-strong rounded-full px-3 py-1 gap-3 bg-light-surface-subtle text-body-sm">
+              <button type="button" aria-label="Decrease quantity">-</button>
+              <span class="font-title tabular-nums">1</span>
+              <button type="button" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="px-3 py-1 rounded-md border border-light-outline text-body-sm text-light-on-surface">Delete</button>
+            <button type="button" class="px-3 py-1 rounded-md border border-light-outline text-body-sm text-light-on-surface">Save for later</button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

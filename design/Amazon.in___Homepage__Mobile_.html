@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon.in — Mobile Homepage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3e08e99372fc69c8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'squid-ink': '#131921',
+        'on-squid-ink': '#FFFFFF',
+        'slate-navy': '#232F3E',
+        'on-slate-navy': '#FFFFFF',
+        'footer-deep': '#131A22',
+        'on-footer-deep': '#DDDDDD',
+        'search-amber': '#FEBD69',
+        'on-search-amber': '#131921',
+        'cta-yellow': '#FFD814',
+        'on-cta-yellow': '#0F1111',
+        'cta-yellow-hover': '#F7CA00',
+        'cta-orange': '#FFA41C',
+        'on-cta-orange': '#0F1111',
+        'amazon-orange': '#FF9900',
+        'deal-red': '#CC0C39',
+        'on-deal-red': '#FFFFFF',
+        'prime-blue': '#146EB4',
+        'link-teal': '#007185',
+        'link-hover': '#C7511F',
+        'success': '#067D62',
+        'on-success': '#FFFFFF',
+        'light-primary': '#131921',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#007185',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0F1111',
+        'light-surface-canvas': '#E3E6E6',
+        'light-surface-subtle': '#F7F8F8',
+        'light-surface-tint': '#F0F2F2',
+        'light-on-surface-muted': '#565959',
+        'light-outline': '#D5D9D9',
+        'light-outline-strong': '#888C8C',
+      },
+      borderRadius: {
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['21px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-canvas text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Amazon.in Header -->
+    <header class="bg-squid-ink text-on-squid-ink sticky top-0 z-30">
+      <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" aria-label="Menu" class="p-1">
+            <span class="material-symbols-outlined text-headline-lg text-on-squid-ink" aria-hidden="true">menu</span>
+          </button>
+          <a href="#top" class="flex items-baseline gap-0.5">
+            <span class="font-headline text-headline-md text-on-squid-ink tracking-tight">amazon</span>
+            <span class="font-body text-body-sm text-amazon-orange font-semibold">.in</span>
+          </a>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#account" class="text-label-md text-on-squid-ink">Sign in ›</a>
+          <a href="#cart" class="relative flex items-center">
+            <span class="material-symbols-outlined text-headline-lg text-on-squid-ink" aria-hidden="true">shopping_cart</span>
+            <span class="ml-0.5 font-title text-title-sm text-amazon-orange tabular-nums">3</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Mobile Search Bar -->
+      <div class="px-gutter-md pb-gutter-sm">
+        <form role="search" class="flex items-stretch rounded-md overflow-hidden bg-light-surface">
+          <input type="search" aria-label="Search Amazon.in" placeholder="Search Amazon.in" class="flex-1 border-0 bg-light-surface text-light-on-surface placeholder-light-on-surface-muted text-body-md px-gutter-md py-2 focus:ring-0">
+          <button type="submit" aria-label="Search" class="bg-search-amber text-on-search-amber px-3 flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">search</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Deliver To Strip -->
+      <div class="bg-slate-navy text-on-slate-navy px-gutter-md py-2 flex items-center gap-1.5 text-label-sm">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+        <span>Deliver to Bengaluru 560001</span>
+      </div>
+    </header>
+
+    <!-- Main Mobile Content -->
+    <main class="flex-1 flex flex-col gap-gutter-md pb-section">
+      <!-- Category Pills -->
+      <div class="bg-light-surface px-gutter-md py-2.5 flex items-center gap-gutter-lg overflow-x-auto whitespace-nowrap text-label-md border-b border-light-outline">
+        <a href="#deals" class="text-light-on-surface font-medium">Deals</a>
+        <a href="#mobiles" class="text-light-on-surface">Mobiles</a>
+        <a href="#electronics" class="text-light-on-surface">Electronics</a>
+        <a href="#home" class="text-light-on-surface">Home</a>
+        <a href="#fashion" class="text-light-on-surface">Fashion</a>
+        <a href="#prime" class="text-light-on-surface">Prime</a>
+      </div>
+
+      <!-- Mobile Hero Banner -->
+      <section class="relative h-48 bg-squid-ink overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZyimbK23LhxJS99PA4QByy8zTLKSgevohurTI8Fvms1f2tAebVkjrrKQ1AWOz4M8GpNmWFIfaqYsZrsQyXyiP13ZyBhkb0tx54TMzQfS3aOCdQp9eBaJNQE_NCtInxY5mowRT9XaWyGwjumQHRcyTIb7TavtN2fwLJ0qgbDW-VkJhuWrfU4wojx_nuqjrXVwO4OGou2-9hrFyHedg7KN5ovk9hgEGGkWQOhXYMyAMX321ea3y8iIlcCQEalPcaA" alt="Electronics Sale" class="w-full h-full object-cover object-right" data-stitch-original-src="3f514d44215896e1===../../images/hero_festival_banner.jpg">
+        <div class="absolute inset-0 bg-gradient-to-r from-squid-ink/90 via-squid-ink/60 to-transparent flex items-center px-gutter-lg">
+          <div class="max-w-[230px] flex flex-col gap-1.5">
+            <span class="w-fit rounded-xs bg-deal-red text-on-deal-red px-1.5 py-0.5 font-label text-label-sm">Top Deals</span>
+            <h1 class="font-headline text-display-lg-mobile text-on-squid-ink leading-tight">Up to 60% off Electronics</h1>
+            <a href="#deals" class="text-label-sm text-search-amber font-semibold">Shop now ›</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2x2 Bento Card -->
+      <section class="bg-light-surface p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Up to 60% off | Audio &amp; Tech</h2>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <a href="#headphones" class="flex flex-col gap-1">
+            <div class="bg-light-surface-subtle aspect-square p-2 flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-kTTHJG9SuM8Y2g63ZIGSvn-LqFHq8Ywy1i49kmmHTVry2EFb3ILVproPXqeuimvZOZeg8AUQcOZn7jMMIf5_mnn7nRb6ntDzsJe-bzaeF8z_bkfmsS7YQ3EOUb1uuy0tJPOKOnEm8wZh99Hsv-5sKoeNoMOzGy0yCmO_KATVJwyM_gKbWtT8HND9MFnd3X1xBJYyaos7Orbp45zxmDakyqPARev_WCSnxbubVWIJ1XSjzZX5JfhbCBuKqBO2" alt="Headphones" class="w-full h-full object-contain" data-stitch-original-src="df88b68875a59cb5===../../images/prod_sony_headphones.jpg">
+            </div>
+            <span class="text-body-sm text-light-on-surface">Headphones</span>
+          </a>
+          <a href="#smartwatch" class="flex flex-col gap-1">
+            <div class="bg-light-surface-subtle aspect-square p-2 flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaGBkBvZg5KqNVqdmI6sdCBtxh-MC1d_U8Xx08FzgNjkyBwWct-qw2hoE5ttrh0Qo95xwmZPTAARc0Ad4tX95-IfLndNgLDLbHrbNCVn_iHD2-JRRq3Wy9jQG9-8ez9YZLo1c2pESSysc5ZM1PJ4_s0U3KqHBLElqXZ9XkZrcms_NKU_-3FS0Ag--gNdY_-waAHVsN58nb8Obw-f-PVZkZkEfwcPPMT91aD-KERWV8jKNqTfw0-Hg8Cxk" alt="Smartwatches" class="w-full h-full object-contain" data-stitch-original-src="a719210209e5fc17===../../images/prod_smartwatch.jpg">
+            </div>
+            <span class="text-body-sm text-light-on-surface">Smartwatches</span>
+          </a>
+          <a href="#speakers" class="flex flex-col gap-1">
+            <div class="bg-light-surface-subtle aspect-square p-2 flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6-kTmmAUgrXtwhHqr1XC2GmEQz9L9zgkPBW_Tm28cOE8hMe2wJZ0Ro4Y1I33HWeczQyinjXTTeETlP-GYUcq8EBv3UUZAloq_0TeqDfj7NTHNt7UCqe5X9p_MHurEhhI1yv8BkicoJSlzV32q7V0eC5LXDzEolDsqKb5sNxLsxvL44nAiaYmBnFD3vlE2X_qsnkFSrUUZW7vkYLdURwvJiFf9a-5BchyjtTeamjbPJjkpKGBoMvLA" alt="Smart speakers" class="w-full h-full object-contain" data-stitch-original-src="151d941476a5cf41===../../images/prod_echo_dot.jpg">
+            </div>
+            <span class="text-body-sm text-light-on-surface">Smart speakers</span>
+          </a>
+          <a href="#laptops" class="flex flex-col gap-1">
+            <div class="bg-light-surface-subtle aspect-square p-2 flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBISJZRKoHpCmNXxXBbA263XHX6e9Qa7_mQX17BsCK3Xh-8iNPAT6qCV8eq1DCTjK8uhK6dua4WqlrmLknaaA8QJqN-0_ss3ervLDHTXWk9cMadPIjONCMbJYeyciXUnhK948vjcKEGxQ-N_A6VJr5QFpFq1hvTFGaAgMK53qZC8sQZKmswIHFXlgEH85SM6_ROkKQmHNlQwQ928-hwMcDPea7QYXaozjnLqNZ4RpRgvAjLxV6RCRq6BmkC" alt="Laptops" class="w-full h-full object-contain" data-stitch-original-src="0789804aa2bb7a48===../../images/prod_macbook_air.jpg">
+            </div>
+            <span class="text-body-sm text-light-on-surface">Laptops</span>
+          </a>
+        </div>
+        <a href="#all" class="text-body-sm text-link-teal">See all offers</a>
+      </section>
+
+      <!-- Sign in Prompt -->
+      <section class="bg-light-surface p-gutter-lg flex flex-col gap-gutter-sm">
+        <h2 class="font-title text-title-md text-light-on-surface">Sign in for the best experience</h2>
+        <button type="button" class="w-full rounded-full bg-cta-yellow text-on-cta-yellow font-label text-label-md py-2">
+          Sign in securely
+        </button>
+      </section>
+
+      <!-- Today's Deals List -->
+      <section class="bg-light-surface p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Deals for you</h2>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <a href="#d1" class="border border-light-outline rounded-sm p-2 flex flex-col gap-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdQ-iD5AJShPl-yZvEFe9xOtS_csnxC_hF02a0jIvDgYySPnytfXdN5xbo5zLblLibf0RsdW7D_jG2dZ5v19C0r5IjPo4SYKXn2RkrEsM-J3tNu1vgXF8MieHDKD453khifeg1Vd-DS2eqeib8d-Rkk27uurnAEAZZNJhdzU3aKNgN8stzoLDO1VjjLaSMyRleWxbGNofHIg9IgTZ4YyEzMD_51gAT6oIK8j67lS30p4n63DbvVjzZ" alt="Air Fryer" class="h-28 object-contain mx-auto" data-stitch-original-src="428e3b53ebf449e1===../../images/prod_air_fryer.jpg">
+            <span class="w-fit rounded-xs bg-deal-red text-on-deal-red px-1.5 py-0.5 text-label-sm">35% off</span>
+            <span class="text-body-sm text-light-on-surface line-clamp-1">Philips Air Fryer</span>
+            <span class="font-title text-title-sm tabular-nums">₹7,799</span>
+          </a>
+          <a href="#d2" class="border border-light-outline rounded-sm p-2 flex flex-col gap-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrABojYxHFfBaqpQxZrjaCHJVhq-wfM5awZuGFbFsnjlB_dv6SAcZs2sFHsYZe-QM6w4NwY1EQItfVHtn8emKeh0KPp4aTkDUmRS3kkRnGFlH_Y36yfIa6QjkSKADgDLametoSEOETHCcbM5T_bDAAuOD-qarfhFHTNtbdjjaT7ky1EYTcx9ttoJ53g5PGCJjYzwVCLtRg6hqnzw2w6O0vg6UXT35DbqjInzqBYm7v3xN9WBukYe3miTQYs" alt="iPhone 16 Pro" class="h-28 object-contain mx-auto" data-stitch-original-src="de50390e49ec8315===../../images/prod_iphone_pro.jpg">
+            <span class="w-fit rounded-xs bg-deal-red text-on-deal-red px-1.5 py-0.5 text-label-sm">Top Deal</span>
+            <span class="text-body-sm text-light-on-surface line-clamp-1">iPhone 16 Pro</span>
+            <span class="font-title text-title-sm tabular-nums">₹1,29,900</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

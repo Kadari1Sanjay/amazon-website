@@ -1,0 +1,30 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment & local credential files (never commit secrets)
+.env
+.env.*
+.env.local
+.env.*.local
+!.env.example
+
+# Keys, certificates & local secret stores
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+secrets/
+secrets/.env
+
+# Service-account, cloud and registry credential files
+credentials*.json
+service-account*.json
+.npmrc
+
+
